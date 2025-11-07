@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AstroServer", "AstroServer\AstroServer.csproj", "{40FBB1DD-1853-449D-8B5E-168476507A45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AstroMath", "AstroMathh\AstroMath.csproj", "{FDBF89B7-57FF-4D16-96F4-F811C7BD2708}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AstroClient", "AstroClient\AstroClient.csproj", "{E57104E2-FDC5-4232-8C87-41E64BD6EEFB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{40FBB1DD-1853-449D-8B5E-168476507A45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40FBB1DD-1853-449D-8B5E-168476507A45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40FBB1DD-1853-449D-8B5E-168476507A45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40FBB1DD-1853-449D-8B5E-168476507A45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FDBF89B7-57FF-4D16-96F4-F811C7BD2708}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDBF89B7-57FF-4D16-96F4-F811C7BD2708}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDBF89B7-57FF-4D16-96F4-F811C7BD2708}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDBF89B7-57FF-4D16-96F4-F811C7BD2708}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E57104E2-FDC5-4232-8C87-41E64BD6EEFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E57104E2-FDC5-4232-8C87-41E64BD6EEFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E57104E2-FDC5-4232-8C87-41E64BD6EEFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E57104E2-FDC5-4232-8C87-41E64BD6EEFB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6150F920-E7D4-48B9-BFBC-DD71C39D8909}
+	EndGlobalSection
+EndGlobal
